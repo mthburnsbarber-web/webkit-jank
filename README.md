@@ -4,7 +4,7 @@ Measure scroll smoothness in Safari's engine, headless. It scrolls a page top to
 reports every frame: median, 95th percentile, worst frame, and how many frames took longer than 34 and 50 ms.
 
 ```
-$ npx webkit-jank https://talktoais.com/ --blank
+$ npx github:mthburnsbarber-web/webkit-jank https://talktoais.com/ --blank
 
 https://talktoais.com/  [webkit 1440x900@2x, 24 px/frame]
   196 frames over 4723 px · median 16 ms · p95 19 ms · worst 19 ms · over 34 ms: 0 · over 50 ms: 0 · black samples: 0/8
@@ -29,9 +29,9 @@ Two things it handles that a quick script gets wrong:
 Needs Node 18 or newer and Playwright's WebKit (`npx playwright install webkit`).
 
 ```bash
-npx webkit-jank https://example.com/ https://example.com/features
-npx webkit-jank https://example.com/ --engine chromium      # the same run in Chromium, to compare
-npx webkit-jank https://staging.example.com/ --max-hitches 2 # exit 1 above two frames over 50 ms
+npx github:mthburnsbarber-web/webkit-jank https://example.com/ https://example.com/features
+npx github:mthburnsbarber-web/webkit-jank https://example.com/ --engine chromium      # the same run in Chromium, to compare
+npx github:mthburnsbarber-web/webkit-jank https://staging.example.com/ --max-hitches 2 # exit 1 above two frames over 50 ms
 ```
 
 | Option | What it does |
